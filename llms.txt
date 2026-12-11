@@ -1,5 +1,13 @@
 # FinPulse — Pakistan Finance Hub
 > Live currency rates (USD/PKR, EUR, GBP), gold and silver rates, fuel prices, crypto prices, plus free SIP, EMI, income tax and currency converter calculators for Pakistan. Financial inputs are never stored.
 
-- Home: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/
+- Home — today's rates board: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/
+- Gold Rate in Pakistan Today (24K/22K per tola and 10 gram, silver): https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/gold-rate-pakistan/
+- SIP Calculator Pakistan: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/sip-calculator/
+- Compound Interest Calculator: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/compound-interest-calculator/
+- EMI Calculator (loan monthly instalment): https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/emi-calculator/
+- Loan Comparison Calculator: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/loan-comparison-calculator/
+- Income Tax Calculator Pakistan: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/income-tax-calculator-pakistan/
+- Gold Converter (tola, masha, grams): https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/gold-converter/
+- Currency Converter (PKR): https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/currency-converter/
 - Sitemap: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/sitemap.xml
