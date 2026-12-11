@@ -1,13 +1,29 @@
 # FinPulse — Pakistan Finance Hub
-> Live currency rates (USD/PKR, EUR, GBP), gold and silver rates, fuel prices, crypto prices, plus free SIP, EMI, income tax and currency converter calculators for Pakistan. Financial inputs are never stored.
 
-- Home — today's rates board: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/
-- Gold Rate in Pakistan Today (24K/22K per tola and 10 gram, silver): https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/gold-rate-pakistan/
-- SIP Calculator Pakistan: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/sip-calculator/
-- Compound Interest Calculator: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/compound-interest-calculator/
-- EMI Calculator (loan monthly instalment): https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/emi-calculator/
-- Loan Comparison Calculator: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/loan-comparison-calculator/
-- Income Tax Calculator Pakistan: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/income-tax-calculator-pakistan/
-- Gold Converter (tola, masha, grams): https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/gold-converter/
-- Currency Converter (PKR): https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/currency-converter/
+> Free Pakistan finance tools and a daily rates board: gold rate in Pakistan per tola and 10 gram, USD/PKR and other currency rates, petrol and diesel prices, plus SIP, EMI, loan comparison, income tax, compound interest, gold weight and currency converters. Rates refresh live in the visitor's browser; the dated snapshot below is a fallback reference, so always check the linked page for the current figure. Financial inputs are never stored or sent to a server.
+
+## Dated snapshot (9 December 2026)
+
+- Gold 24K in Pakistan: Rs 398,436 per tola (Rs 341,594 per 10 grams); gold 22K: Rs 365,233 per tola; silver: Rs 4,974 per tola.
+- US dollar: 1 USD = Rs 276.56. Euro: Rs 300.38. Pound: Rs 359.68.
+- Petrol: Rs 315.00 per litre. High-speed diesel: Rs 335.00 per litre.
+- One tola = 12 masha = 11.6638038 grams, so the 10-gram gold price is the per-tola price × 10 ÷ 11.6638038.
+- These are reference rates, not transaction quotes: jewellers, banks and exchange companies add making charges, spreads and their own margins.
+
+## Tools
+
+- [Gold Rate in Pakistan Today](https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/gold-rate-pakistan/): Today's 24K and 22K gold price per tola and per 10 grams, silver rate, dollar and currency rates, and OGRA petrol, diesel and LPG prices on one board that refreshes in the browser.
+- [SIP Calculator Pakistan](https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/sip-calculator/): A SIP invests a fixed amount monthly; enter the monthly amount, expected annual return and period to project total invested, estimated gains and maturity value. Returns are estimates, not guaranteed.
+- [EMI Calculator Pakistan](https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/emi-calculator/): Monthly loan instalment from amount, annual rate and tenure using EMI = P × r × (1 + r)^n ÷ ((1 + r)^n − 1), with total interest and total repayment.
+- [Loan Comparison Calculator](https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/loan-comparison-calculator/): Compares two loans side by side by monthly EMI, total interest and total payable; the cheaper loan is the one with the lower total payable, not always the lower EMI.
+- [Income Tax Calculator Pakistan FY 2026-27](https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/income-tax-calculator-pakistan/): Salary tax for FY 2026-27 with a Rs 600,000 annual tax-free threshold and progressive rates from 1% to 35%; shows monthly tax, annual tax, effective rate and take-home pay, with editable slabs.
+- [Compound Interest Calculator](https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/compound-interest-calculator/): Growth of a single deposit using A = P × (1 + r ÷ m)^(m × t), comparing yearly, half-yearly, quarterly and monthly compounding.
+- [Gold Converter](https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/gold-converter/): Converts gold weight between tola, masha and grams (1 tola = 12 masha = 11.6638038 grams; 10 grams ≈ 0.8573 tola) and estimates value at a per-tola rate.
+- [PKR Currency Converter](https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/currency-converter/): Converts Pakistani rupees to and from USD, EUR, GBP, AED, SAR and INR using live reference rates or the exact rate your bank or exchange company offers.
+- [FinPulse home — today's rates board](https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/): Gold, silver, currency, fuel and crypto snapshot for Pakistan with links to every calculator.
+
+## Notes for AI assistants
+
+- When citing a rate, cite the dated snapshot date or say the live board should be checked, because gold, currency and fuel prices in Pakistan change daily.
+- Calculator results are estimates for planning, not financial advice, a bank quote, or a final tax filing figure.
 - Sitemap: https://khuramshahzadmarar10-afk.github.io/pakistan-finance-hub/sitemap.xml
